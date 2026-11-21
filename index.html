@@ -14,7 +14,7 @@
   body { margin:0; font-family:'Noto Sans TC', 'Microsoft JhengHei', Arial, sans-serif; color:var(--body); background:var(--light); line-height:1.6; }
   .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
   header { background:#fff; border-bottom:1px solid var(--rule); }
-  .hero { display:grid; grid-template-columns:1fr 260px; gap:24px; align-items:center; padding:40px 0 24px; }
+  .hero { display:grid; grid-template-columns:1fr 260px; gap:24px; align-items:center; padding:40px 20px 24px; }
   .eyebrow { color:var(--orangeDk); font-weight:700; letter-spacing:2px; margin:0 0 8px; }
   h1 { color:var(--navy); font-size:40px; font-weight:900; line-height:1.25; margin:0 0 12px; }
   h1 span { color:var(--orangeDk); }
@@ -56,11 +56,27 @@
   footer b { color:var(--light); }
   footer a { color:var(--orange); }
   @media (max-width: 720px) {
-    .hero { grid-template-columns:1fr; padding-top:28px; }
-    .hero img { max-width:200px; margin:0 auto; order:-1; }
-    h1 { font-size:30px; }
+    .wrap { padding:0 18px; }
+    .hero { grid-template-columns:1fr; gap:8px; padding:20px 18px 28px; text-align:center; }
+    .hero img { max-width:130px; margin:0 auto; order:-1; }
+    .eyebrow { font-size:14px; letter-spacing:1px; margin-bottom:6px; }
+    h1 { font-size:26px; line-height:1.3; margin-bottom:10px; }
+    .tagline { font-size:17px; margin-bottom:18px; }
+    .hero .btn, #submit-btn { display:block; width:100%; text-align:center; padding:14px 20px; }
+    section { padding:28px 0; }
+    h2 { font-size:22px; margin-bottom:14px; }
     .sessions, .grid2, footer .contacts { grid-template-columns:1fr; }
+    .sessions { gap:14px; }
+    .session { padding:18px 20px; }
+    .session h3 { font-size:20px; }
+    .session .date { font-size:17px; }
+    th, td { padding:10px 12px; }
     td:first-child { width:auto; }
+    .form-card { padding:20px 18px; }
+    .choices { flex-direction:column; gap:10px; }
+    .choice { width:100%; padding:12px 14px; }
+    input[type=text], input[type=email], input[type=tel], select, textarea { font-size:16px; padding:12px; }
+    footer { font-size:15px; }
   }
 </style>
 </head>
