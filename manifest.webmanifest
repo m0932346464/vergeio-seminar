@@ -2,7 +2,7 @@
   "name": "VergeIO SI 夥伴說明會",
   "short_name": "VergeIO說明會",
   "start_url": "./",
-  "display": "browser",
+  "display": "standalone",
   "theme_color": "#0E1B2C",
   "background_color": "#F5F6F2",
   "icons": [
