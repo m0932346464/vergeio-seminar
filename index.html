@@ -25,6 +25,9 @@
   .eyebrow { color:var(--orangeDk); font-weight:700; letter-spacing:2px; margin:0 0 8px; }
   h1 { color:var(--navy); font-size:40px; font-weight:900; line-height:1.25; margin:0 0 12px; }
   h1 span { color:var(--orangeDk); }
+  h1 b { font-weight:inherit; }
+  h1 .l1 { font-size:31px; white-space:nowrap; }
+  h1 .nw { white-space:nowrap; }
   .tagline { font-size:20px; margin:0 0 20px; }
   .btn { display:inline-block; background:var(--orange); color:var(--navy); font-weight:700; font-size:18px; padding:12px 28px; border-radius:10px; text-decoration:none; border:0; cursor:pointer; font-family:inherit; }
   .btn:hover { background:#E07A16; }
@@ -36,7 +39,8 @@
   .session .addr { color:var(--muted, #6B7480); font-size:15px; }
   .session { background:#fff; border:2px solid var(--orange); border-radius:14px; padding:24px; }
   .session h3 { margin:0 0 4px; color:var(--navy); font-size:24px; }
-  .session .date { color:var(--orangeDk); font-size:20px; font-weight:700; margin:0 0 10px; }
+  .session .date { color:var(--orangeDk); font-size:20px; font-weight:700; margin:0 0 10px; line-height:1.35; }
+  .session .date small { display:block; font-size:inherit; }
   .session p { margin:4px 0; }
   .tbd { color:var(--muted); }
   table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--rule); }
@@ -70,6 +74,7 @@
     .hero img { max-width:130px; margin:0 auto; order:-1; }
     .eyebrow { font-size:14px; letter-spacing:1px; margin-bottom:6px; }
     h1 { font-size:26px; line-height:1.3; margin-bottom:10px; }
+    h1 .l1 { font-size:21px; white-space:normal; }
     .tagline { font-size:17px; margin-bottom:18px; }
     .hero .btn, #submit-btn { display:block; width:100%; text-align:center; padding:14px 20px; }
     section { padding:28px 0; }
@@ -95,7 +100,7 @@
   <div class="wrap hero">
     <div>
       <p class="eyebrow">建達國際｜SI 夥伴限定說明會</p>
-      <h1>VMware 替代方案｜VergeOS × QSAN<br><span>SI 夥伴說明會</span></h1>
+      <h1><b class="l1"><b class="nw">VMware 替代方案</b>｜<b class="nw">VergeOS × QSAN</b></b><br><span>SI 夥伴說明會</span></h1>
       <p class="tagline">告別高價虛擬化，平台與儲存一次到位</p>
       <a class="btn" href="#signup">立即報名</a>
     </div>
@@ -110,19 +115,19 @@
       <div class="sessions">
         <div class="session">
           <h3>高雄場</h3>
-          <p class="date">2027/1/12（二）13:30–16:30</p>
+          <p class="date">2027/1/12（二）<small>13:30–16:30</small></p>
           <p>紅頂穀創穀物文創樂園</p>
           <p class="addr">高雄市左營區民族一路709號</p>
         </div>
         <div class="session">
           <h3>台中場</h3>
-          <p class="date">2027/1/13（三）13:30–16:30</p>
+          <p class="date">2027/1/13（三）<small>13:30–16:30</small></p>
           <p>思默好時 Smohouse</p>
           <p class="addr">台中市南屯區大墩六街208號</p>
         </div>
         <div class="session">
           <h3>台北場</h3>
-          <p class="date">2027/1/14（四）13:30–16:30</p>
+          <p class="date">2027/1/14（四）<small>13:30–16:30</small></p>
           <p>建達國際 新店總公司 501 會議室</p>
           <p class="addr">新北市新店區中正路531號5樓</p>
         </div>
