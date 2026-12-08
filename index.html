@@ -11,7 +11,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="VergeIO說明會">
 <meta name="theme-color" content="#0E1B2C">
-<meta name="description" content="建達國際 VergeIO 軟硬整合租賃方案 SI 夥伴說明會：高雄場 1/12、台北場 1/14，線上報名。">
+<meta name="description" content="建達國際 VergeIO 軟硬整合租賃方案 SI 夥伴說明會：高雄場 1/12、台中場 1/13、台北場 1/14，線上報名。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -32,7 +32,8 @@
   .hero img { width:100%; height:auto; display:block; mix-blend-mode:multiply; }
   section { padding:36px 0; }
   h2 { color:var(--navy); font-size:26px; margin:0 0 18px; }
-  .sessions { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  .sessions { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .session .addr { color:var(--muted, #6B7480); font-size:15px; }
   .session { background:#fff; border:2px solid var(--orange); border-radius:14px; padding:24px; }
   .session h3 { margin:0 0 4px; color:var(--navy); font-size:24px; }
   .session .date { color:var(--orangeDk); font-size:20px; font-weight:700; margin:0 0 10px; }
@@ -108,12 +109,20 @@
         <div class="session">
           <h3>高雄場</h3>
           <p class="date">2027/1/12（二）13:30–16:00</p>
-          <p>地點：<span class="tbd">確認中，確定後另行通知報名者</span></p>
+          <p>紅頂穀創穀物文創樂園</p>
+          <p class="addr">高雄市左營區民族一路709號</p>
+        </div>
+        <div class="session">
+          <h3>台中場</h3>
+          <p class="date">2027/1/13（三）13:30–16:00</p>
+          <p>思默好時 Smohouse</p>
+          <p class="addr">台中市南屯區大墩六街208號</p>
         </div>
         <div class="session">
           <h3>台北場</h3>
           <p class="date">2027/1/14（四）13:30–16:00</p>
-          <p>地點：建達國際 新店總公司 501 會議室</p>
+          <p>建達國際 新店總公司 501 會議室</p>
+          <p class="addr">新北市新店區中正路531號5樓</p>
         </div>
       </div>
     </div>
@@ -121,7 +130,7 @@
 
   <section style="padding-top:0">
     <div class="wrap">
-      <h2>議程（兩場相同）</h2>
+      <h2>議程（三場相同）</h2>
       <table>
         <tr><th>時間</th><th>內容</th></tr>
         <tr><td>13:30–14:00</td><td>報到</td></tr>
@@ -142,6 +151,7 @@
             <legend>報名場次 <span class="req">*</span></legend>
             <div class="choices">
               <label class="choice"><input type="radio" name="session" value="高雄場 1/12（二）" required> 高雄場 1/12（二）</label>
+              <label class="choice"><input type="radio" name="session" value="台中場 1/13（三）"> 台中場 1/13（三）</label>
               <label class="choice"><input type="radio" name="session" value="台北場 1/14（四）"> 台北場 1/14（四）</label>
             </div>
           </fieldset>
